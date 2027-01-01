@@ -1,0 +1,1 @@
+# Vencord-Guard-Bypassed-ptbr
